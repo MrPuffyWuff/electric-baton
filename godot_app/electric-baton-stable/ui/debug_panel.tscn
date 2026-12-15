@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://ck3upeuhyfpvu"]
 
+[ext_resource type="Script" uid="uid://dg6r2vfint5hr" path="res://ui/debug_panel.gd" id="1_tx07p"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vga5e"]
 
 [node name="DebugPanel" type="Control" unique_id=763542883]
@@ -10,6 +12,7 @@ offset_right = -0.4480133
 offset_bottom = -0.23200989
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_tx07p")
 
 [node name="Panel" type="Panel" parent="." unique_id=850411772]
 layout_mode = 1

@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bg7xlwoua4qtd" path="res://main/main.gd" id="1_53q0u"]
 [ext_resource type="Theme" uid="uid://dvc6015gqcj0e" path="res://assets/light_theme.tres" id="1_pjrb6"]
 [ext_resource type="PackedScene" uid="uid://ck3upeuhyfpvu" path="res://ui/debug_panel.tscn" id="3_xwkvk"]
+[ext_resource type="PackedScene" uid="uid://c16icmxuc1sll" path="res://ui/music_select_panel.tscn" id="4_c651c"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_55d6i"]
 
@@ -40,7 +41,6 @@ offset_bottom = 100.0
 text = "SETTINGS"
 
 [node name="SettingPanel" type="Panel" parent="." unique_id=939378487]
-visible = false
 layout_mode = 0
 offset_left = 16.0
 offset_top = 116.0
@@ -75,12 +75,18 @@ grow_vertical = 0
 text = "APPLY"
 
 [node name="DebugPanel" parent="." unique_id=763542883 instance=ExtResource("3_xwkvk")]
-visible = false
 layout_mode = 1
 offset_left = 899.776
 offset_top = 104.883995
 offset_right = 899.328
 offset_bottom = 104.65199
+
+[node name="MusicSelectPanel" parent="." unique_id=1071456218 instance=ExtResource("4_c651c")]
+layout_mode = 1
+offset_left = 317.0
+offset_top = 106.0
+offset_right = -335.0
+offset_bottom = -42.0
 
 [connection signal="pressed" from="SettingsButton" to="." method="_on_settings_button_pressed"]
 [connection signal="pressed" from="SettingPanel/Apply" to="." method="_on_apply_pressed"]
