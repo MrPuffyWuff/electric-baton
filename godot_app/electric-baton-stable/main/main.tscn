@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://cky2clud4w5f"]
+
+[ext_resource type="Script" uid="uid://bg7xlwoua4qtd" path="res://main/main.gd" id="1_53q0u"]
+
+[node name="main" type="Control" unique_id=380279520]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_53q0u")
+
+[node name="CheckButton" type="CheckButton" parent="." unique_id=312261002]
+layout_mode = 0
+offset_right = 44.0
+offset_bottom = 24.0
+
+[node name="CheckButton2" type="CheckButton" parent="." unique_id=167176178]
+layout_mode = 0
+offset_left = 170.0
+offset_top = 121.0
+offset_right = 214.0
+offset_bottom = 145.0
+
+[node name="CheckButton3" type="CheckButton" parent="." unique_id=1024525733]
+layout_mode = 0
+offset_left = 349.0
+offset_top = 222.0
+offset_right = 393.0
+offset_bottom = 246.0

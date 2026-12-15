@@ -36,8 +36,8 @@ func _on_discovered(info: Dictionary) -> void:
 
 func _on_services_found(services: Array):
 	#print("Services:")
-	for characteristic : Array[Dictionary] in services[0]["uuid"]:
-		print(characteristic[0]["uuid"])
+	for characteristic in services[0]["characteristics"]:
+		print(characteristic["uuid"])
 
 func _on_baton_update(char_uuid: String, data: PackedByteArray):
 	print("Update:")
