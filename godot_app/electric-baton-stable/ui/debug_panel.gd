@@ -10,4 +10,7 @@ func _ready() -> void:
 func _process(delta: float) -> void:
 	if visible == false:
 		return
-	$Data.text = str(Appstate.cur_baton_state)
+	var text = ""
+	for data_point :float in Appstate.cur_baton_state:
+		text += str(data_point) + "\n"
+	$Data.text = text

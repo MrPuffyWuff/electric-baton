@@ -19,7 +19,8 @@ func _input(event: InputEvent) -> void:
 		#print(elapsed_time)
 		#elapsed_time = 0
 	if event is InputEventJoypadMotion:
-		Appstate.cur_baton_state[event.axis] = event.axis_value
+		print(1)
+		Appstate.cur_baton_state[float(event.axis)] = event.axis_value
 
 func _on_apply_pressed() -> void:
 	Appstate.is_dark_mode = $SettingPanel/DarkModeToggle.button_pressed

@@ -41,6 +41,7 @@ offset_bottom = 100.0
 text = "SETTINGS"
 
 [node name="SettingPanel" type="Panel" parent="." unique_id=939378487]
+visible = false
 layout_mode = 0
 offset_left = 16.0
 offset_top = 116.0
@@ -75,6 +76,7 @@ grow_vertical = 0
 text = "APPLY"
 
 [node name="DebugPanel" parent="." unique_id=763542883 instance=ExtResource("3_xwkvk")]
+visible = false
 layout_mode = 1
 offset_left = 899.776
 offset_top = 104.883995

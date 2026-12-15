@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://c16icmxuc1sll"]
 
+[ext_resource type="Script" uid="uid://dv0yf44xdfteq" path="res://ui/music_select_panel.gd" id="1_scojf"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ngkul"]
 
 [node name="MusicSelectPanel" type="Control" unique_id=1071456218]
@@ -11,6 +13,7 @@ offset_right = -652.0
 offset_bottom = -148.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_scojf")
 
 [node name="Panel" type="Panel" parent="." unique_id=1658410472]
 layout_mode = 1
@@ -27,14 +30,27 @@ offset_right = 40.0
 offset_bottom = 23.0
 text = "Music Select"
 
-[node name="OptionButton" type="OptionButton" parent="." unique_id=1594425432]
+[node name="MusicChoices" type="OptionButton" parent="." unique_id=1594425432]
 layout_mode = 0
-offset_left = 16.0
-offset_top = 42.0
-offset_right = 116.0
-offset_bottom = 77.0
-item_count = 2
-popup/item_0/text = "test"
-popup/item_0/id = 0
-popup/item_1/text = "test2"
-popup/item_1/id = 1
+offset_left = 97.0
+offset_top = 49.0
+offset_right = 283.0
+offset_bottom = 84.0
+
+[node name="SelectedTrack" type="Label" parent="." unique_id=107191362]
+layout_mode = 0
+offset_left = 21.0
+offset_top = 53.0
+offset_right = 93.0
+offset_bottom = 76.0
+text = "Selected:"
+
+[node name="FileDialog" type="FileDialog" parent="." unique_id=1164664085]
+oversampling_override = 1.0
+title = "Open a File"
+file_mode = 0
+access = 2
+filters = PackedStringArray("*.wav,*.ogg,*.mp3")
+
+[connection signal="item_selected" from="MusicChoices" to="." method="_on_music_choices_item_selected"]
+[connection signal="file_selected" from="FileDialog" to="." method="_on_file_dialog_file_selected"]
