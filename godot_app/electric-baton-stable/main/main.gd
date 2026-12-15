@@ -1,4 +1,6 @@
 extends Control
+const LIGHT_THEME = preload("uid://dvc6015gqcj0e")
+const DARK_THEME = preload("uid://5d5lb2hcjtul")
 
 
 var elapsed_time : float = 0
@@ -20,3 +22,21 @@ func _input(event: InputEvent) -> void:
 		##print(event)
 		#pass
 	pass
+
+func _on_apply_pressed() -> void:
+	Appstate.is_dark_mode = $SettingPanel/DarkModeToggle.button_pressed
+	Appstate.is_debug_mode = $SettingPanel/DebugModeToggle.button_pressed
+	set_ui_color(Appstate.is_dark_mode)
+	$DebugPanel.visible = Appstate.is_debug_mode
+
+func set_ui_color(is_dark : bool) -> void:
+	var theme : Theme = LIGHT_THEME
+	if is_dark:
+		theme = DARK_THEME
+	self.theme = theme
+
+
+func _on_settings_button_pressed() -> void:
+	$SettingPanel.visible = not $SettingPanel.visible
+	$SettingPanel/DarkModeToggle.button_pressed = Appstate.is_dark_mode
+	$SettingPanel/DebugModeToggle.button_pressed = Appstate.is_debug_mode

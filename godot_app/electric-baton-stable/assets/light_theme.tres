@@ -1,0 +1,8 @@
+[gd_resource type="Theme" format=3 uid="uid://dvc6015gqcj0e"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glfas"]
+bg_color = Color(0.9260111, 0.9260112, 0.9260112, 1)
+
+[resource]
+Label/colors/font_color = Color(0, 0, 0, 1)
+Panel/styles/panel = SubResource("StyleBoxFlat_glfas")
