@@ -91,10 +91,13 @@ void setup() {
   pinMode(LED_BUILTIN, OUTPUT);
   digitalWrite(LED_BUILTIN, LOW);
 
+  
   BLEMIDI.setHandleConnected(onConnected);
   BLEMIDI.setHandleDisconnected(onDisconnected);
 
   MIDI.begin();
+
+  //Serial.println(BLEMIDI::getAddress().toString().c_str());
 
   Serial.println("Orientation Sensor Test"); Serial.println("");
   /* Initialise the sensor */
